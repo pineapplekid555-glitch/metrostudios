@@ -52,8 +52,8 @@ window.SITE = {
     },
 
     "project-alba": {
-      status: "dev",
-      release: "",
+      status: "Cancelled",
+      release: "None",
       play: "",
       website: "",
       screenshots: [
@@ -62,8 +62,8 @@ window.SITE = {
     },
 
     "oath-of-caledonia": {
-      status: "dev",
-      release: "",
+      status: "Paused",
+      release: "2027",
       play: "",
       website: "",
       screenshots: [
@@ -155,7 +155,7 @@ window.SITE = {
         description: "Set the direction for each game and keep the whole studio moving the same way.",
         open: false,
         members: [
-          { name: "Ben", username: "pineapplekid555", title: "Owner and game lead" },
+          { name: "Ben", username: "pineapplekid555", title: "Game lead" },
           { name: "Sonny", username: "muirs2501", title: "Game lead" }
         ]
       },
